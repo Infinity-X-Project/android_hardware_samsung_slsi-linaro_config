@@ -6,6 +6,7 @@
 PRODUCT_SOONG_NAMESPACES += \
     hardware/samsung_slsi-linaro/codec2 \
     hardware/samsung_slsi-linaro/exynos \
+    hardware/samsung_slsi-linaro/exynos/gralloc/gralloc4 \
     hardware/samsung_slsi-linaro/exynos5 \
     hardware/samsung_slsi-linaro/graphics \
     hardware/samsung_slsi-linaro/interfaces \
