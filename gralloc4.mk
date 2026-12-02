@@ -5,6 +5,13 @@
 
 $(call soong_config_set,arm_gralloc,gralloc_version,four)
 
+# Opt in only after the Panfrost graphics build and import tests are ready.
+ifeq ($(TARGET_SOC_BASE),exynos9820)
+ifeq ($(BOARD_EXYNOS_PANFROST_LINEAR_BUFFERS),true)
+$(call soong_config_set_bool,arm_gralloc,panfrost_linear_buffers,true)
+endif
+endif
+
 ifeq ($(BOARD_GPU_SUPPORT_AFBC_BASIC), true)
 $(call soong_config_set_bool,arm_gralloc,mali_gpu_support_afbc_basic,true)
 endif
