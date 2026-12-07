@@ -9,7 +9,8 @@ TARGET_SOC_BASE := exynos9820
 
 # Gralloc
 BOARD_USES_EXYNOS_GRALLOC_VERSION := 4
-# Mali GPU AFBC; Panfrost builds import linear buffers only.
+# GPU AFBC allocation is disabled when the Panfrost linear policy is selected.
+# The independent hardware composer AFBC setting is retained below.
 ifneq ($(BOARD_EXYNOS_PANFROST_LINEAR_BUFFERS),true)
 BOARD_GPU_SUPPORT_AFBC_BASIC := true
 endif
